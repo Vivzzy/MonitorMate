@@ -1,0 +1,1 @@
+MonitorMate is a utility designed to manage application windows based on the status of connected monitors. The main purpose of the program is to automatically move windows from a disabled monitor to the active display and return them when the screen is turned on.
